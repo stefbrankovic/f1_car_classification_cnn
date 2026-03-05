@@ -1,0 +1,9 @@
+os
+google.colab
+matplotlib
+tensorflow
+random
+keras
+numpy
+sklearn
+seaborn
